@@ -11,10 +11,12 @@
     "test:chrome": "playwright test --project=chromium",
     "test:firefox": "playwright test --project=firefox",
     "test:webkit": "playwright test --project=webkit",
+    "pw:cli": "playwright-cli",
     "report": "playwright show-report",
     "install:browsers": "playwright install --with-deps"
   },
   "devDependencies": {
+    "@playwright/cli": "^0.1.14",
     "@playwright/test": "^1.44.0",
     "dotenv": "^16.4.5"
   }
